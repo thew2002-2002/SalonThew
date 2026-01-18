@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#FADADD">
+
+    <!-- Circle Image -->
+    <ImageView
+        android:id="@+id/onboardImage"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:src="@drawable/salon"
+        android:layout_marginTop="40dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle_background" />
+
+
+    <!-- Get Started Button -->
+    <Button
+        android:id="@+id/btnGetStarted"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:text="Get Started"
+        android:background="@drawable/gradient_button"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="30dp" />
+
+</LinearLayout>

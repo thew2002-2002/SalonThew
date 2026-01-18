@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFE4F2"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/imgBackArrow"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/backarrow"/>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Beautician"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#B00050"
+        android:layout_marginBottom="20dp" />
+
+
+
+    <ImageView
+        android:id="@+id/ivBeautician"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:src="@drawable/beautician1"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvBeauticianName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mrs. Jesika"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:textColor="#B00050"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/tvBeauticianDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ms. Jeshika is a skilled beautician specializing in hair, skin, makeup, and nails. With creativity and care, she delivers personalized beauty services, ensuring every client feels confident, refreshed, and stylish, whether for daily grooming or special occasions."
+        android:textSize="14sp"
+        android:textColor="#FF1744"
+        android:layout_marginBottom="210dp" />
+
+    <Button
+        android:id="@+id/btnBookAppointment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Appointments"
+        android:background="@drawable/rounded_button"
+        android:textColor="#FFF"
+        android:padding="12dp" />
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+
+        android:layout_marginTop="4dp"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="35dp"
+            android:src="@drawable/home"/>
+
+        <ImageView
+            android:id="@+id/navProfile"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="35dp"
+            android:src="@drawable/profile"/>
+
+        <ImageView
+            android:id="@+id/navTools"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_marginHorizontal="35dp"
+            android:src="@drawable/tools"/>
+    </LinearLayout>
+</LinearLayout>
